@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["48_151"]=[["821675afbdea","Kalispera Mode Favignana","a","clothing store","+39 347 663 9417","http://www.tagstoreitalia.it/","","https://www.facebook.com/1281852865203120","Via Vittorio Emanuele, 3",37.96835,12.0729,"Favignana","IT","a",91,"m"]];

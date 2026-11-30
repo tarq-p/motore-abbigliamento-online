@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["57_147"]={"o277caf5ec085":{"vivo":true,"lingua":"en","uomo":2,"donna":2,"outlet":2,"data":"2026-11-30","url":"https://store.terranovastyle.com/256-terranova-via-achille-grandi-ragusa-rg?utm_source=BingPlaces&utm_medium=SchedaLocal&utm_campaign=SL-Italia"}};

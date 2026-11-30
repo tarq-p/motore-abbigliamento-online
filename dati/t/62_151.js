@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["62_151"]=[["eca83a319a64","Sclapari Di Sclapari Domenico","a","clothing store","+39 0965 782020","","sclapari@libero.it","https://www.facebook.com/101732244938427","Via Nazionale, 8",37.94201,15.71307,"Montebello Jonico","IT","a",99,""]];

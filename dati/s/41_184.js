@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["41_184"]={"oeb655f721f85":{"vivo":true,"lingua":"it","email":["onlineshop@nkd.com"],"social":{"instagram":"https://www.instagram.com/nkd.italia/","facebook":"https://www.facebook.com/NKD.Italia"},"uomo":34,"donna":144,"maglia":12,"italia":1,"negozio":16,"data":"2026-11-30","url":"https://www.nkd.it/"}};

@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["32_183"]=[["725b83779abe","Bellotti Sport","a","clothing store","","http://bellottisport.amawebs.com","","","Via della Fonderia 5",45.77231,8.09424,"Scopello","IT","a",50,""]];

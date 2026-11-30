@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Motore Abbigliamento · Boutique all'estero per Vela Blu</title>
+<title>Motore Abbigliamento · Boutique e agenti per Vela Blu</title>
 <meta name="description" content="Trova all'estero le boutique uomo di fascia alta a cui proporre polo in filo di Scozia e maglieria italiana: punteggio e messaggio nella loro lingua.">
 <meta name="theme-color" content="#14284b">
 <meta name="robots" content="noindex,nofollow,noarchive">
@@ -22,7 +22,7 @@
 
 <header class="hero"><div class="in">
   <div class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8v38H12z" fill="#fff"/><path d="M36 15l16 31H36z" fill="#9fc3f0"/><path d="M8 52h48" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg><span>Motore Abbigliamento · Vela Blu</span></div>
-  <h1>Trova le boutique giuste all'estero</h1>
+  <h1>Trova le boutique e gli agenti giusti, in Italia e all'estero</h1>
   <p>Negozi uomo di fascia alta che vendono già maglieria italiana: ti dico da chi partire e ti preparo il messaggio nella loro lingua.</p>
 </div></header>
 
@@ -568,7 +568,7 @@ async function leggiSitoLocale(id,btn){
 }
 
 // ---- negozi con dati poco affidabili: senza stato al registro e affidabilità della fonte sotto 50 su 100
-function pocoAffidabile(l){ return l.stato!=='a' && l.aff!=null && l.aff<50; }
+function pocoAffidabile(l){ return l.stato!=='a' && l.giudizio!=='SI' && l.aff!=null && l.aff<50; }
 
 // ---- lista di lavoro: stato e note per ogni negozio o agenzia, salvati nel browser
 const STATI = {da:'Da contattare', co:'Contattato', tr:'In trattativa', cl:'Già cliente', no:'Non interessa'};

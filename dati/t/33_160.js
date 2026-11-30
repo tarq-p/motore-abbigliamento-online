@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["33_160"]=[["d43c9ac3404e","Orientando di Aresu Massimo","a","fashion and apparel store","+39 0783 52003","","","https://www.facebook.com/435563780358831","Via S'Architeddu, 28",40.02703,8.40977,"Santeru/San Vero Milis","IT","a",56,""]];

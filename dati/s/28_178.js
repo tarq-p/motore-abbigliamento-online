@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["28_178"]={"oda485d17d38d":{"vivo":true,"lingua":"it","prezzo":42,"nPrezzi":57,"email":["info@lamadiaboutique.com"],"social":{"instagram":"https://www.instagram.com/la_madia_boutique/"},"sartoria":2,"negozio":11,"data":"2026-11-30","url":"http://www.lamadiaboutique.com/"}};

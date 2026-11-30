@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["35_155"]={"o9ab86a5ad41f":{"data":"2026-11-23","motivo":"HTTP Error 429: Too Many Requests","url":"https://www.ermannoscervino.com/gb"},"o4a2eab28c532":{"vivo":true,"lingua":"it","uomo":9,"donna":15,"italia":4,"lusso":1,"data":"2026-11-30","url":"https://it.louisvuitton.com/ita-it/negozio/italia/louis-vuitton-turin"}};

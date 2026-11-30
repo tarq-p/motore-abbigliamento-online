@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["41_170"]={"obf5df560fa14":{"vivo":true,"lingua":"en","whatsapp":["393715966838"],"social":{"facebook":"https://fb.com/sartoisola/","instagram":"https://www.instagram.com/danielateliercouture/"},"italia":2,"sartoria":2,"data":"2026-11-30","url":"https://casualunici.com/google-local-business.php"}};

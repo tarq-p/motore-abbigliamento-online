@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["57_166"]=[["cb28aa303d28","Fibre","m","clothing company","","","","https://www.facebook.com/109711258111723","",41.58726,14.27753,"Pettoranello del Molise","IT","n",38,""]];

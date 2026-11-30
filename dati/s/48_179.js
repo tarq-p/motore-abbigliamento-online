@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["48_179"]={"o69caa5029d20":{"vivo":true,"lingua":"en","whatsapp":["923362167471"],"social":{"instagram":"https://www.instagram.com/whatsapp/?hl=en","facebook":"https://www.facebook.com/profile.php?id=100064758844406"},"italia":1,"lavoro":1,"data":"2026-11-23","url":"https://wa.me/923362167471"}};

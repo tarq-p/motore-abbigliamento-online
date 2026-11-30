@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["39_161"]=[["40377332f7d1","2np Summer  Shop","a","fashion and apparel store","+39 339 239 2680","","","","Via Cala Liberotto, 130",40.43257,9.77608,"Orosei","IT","a",58,"m"]];

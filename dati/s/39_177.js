@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["39_177"]={"oe626f360e242":{"data":"2026-11-30","motivo":"non e' una pagina web","url":"https://img.italiaonline.it/0WO5p000002tfyjGAA_boca1.png"},"o58cbea7dd23d":{"data":"2026-11-23","motivo":"pagina troppo lenta","url":"http://www.benetton.com"},"o33bf6ad8581e":{"data":"2026-11-23","motivo":"pagina troppo lenta","url":"http://www.benetton.com"}};

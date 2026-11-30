@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["63_152"]=[["7b7d0cdc048c","Abbigliamento Grillo","a","clothing store","+39 0966 963542","","abbigliamentogrillo@libero.it","https://www.facebook.com/1553445141649060","Via Umberto I, 101",38.23724,15.91827,"Delianuova","IT","n",94,""]];

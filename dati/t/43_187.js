@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["43_187"]=[["294c59be0807","Sport Erwin Stricker 1950","a","clothing store","+39 0473 662501","https://www.sportservice.bz/","","","Località Maso Corto, 12a",46.75729,10.78165,"Schnals - Senales","IT","n",85,""]];

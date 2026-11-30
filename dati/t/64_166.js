@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["64_166"]=[["d492f5befa18","Cose Cosi' Di Santamaria Antonia","a","clothing store","+39 0884 559756","","","","CORSO MATINO 109",41.70916,16.05109,"Mattinata","IT","a",50,""]];

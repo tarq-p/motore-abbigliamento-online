@@ -73,8 +73,9 @@
     const scaffale = mm+mu>0 || noti.length>0;
     if(!li && !scaffale && Array.isArray(l.marchiTutti) && l.marchiTutti.length){ crit.push('I marchi che rappresenta non sono di fascia alta (almeno tra quelli che conosco).'); }
     if(!scaffale && lead>57) lead = 57;
-    // giudizio di un agente che ha letto il sito: «sì» sale in alto, «forse» resta dov'è
+    // giudizio di un agente che ha letto il sito: «sì» sale in alto, «forse» resta sotto tutti i «sì»
     if(l.giudizio==='SI'){ lead = Math.max(lead, 85); perche.push('Un agente di ricerca ha letto il suo sito: agenzia con uomo di fascia adatta.'); scaffaleSi = true; }
+    else if(l.giudizio==='FORSE' && lead>80){ lead = 80; crit.push('Verificata con un dubbio (conflitto o fascia): resta sotto le agenzie confermate.'); }
     const classe = lead>=72?'hi' : lead>=58?'mid' : lead>=42?'val' : 'low';
     return {lead, classe, ind, pesi:PESI, nomi:NOMI_AG, perche, manca, crit, catena:false, scaffale, conf:Math.round(100*w)};
   }

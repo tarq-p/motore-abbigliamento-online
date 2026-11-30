@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["61_167"]={"ob3ac99d2448f":{"vivo":true,"lingua":"it","prezzo":151,"nPrezzi":88,"email":["info@velalatinaboutique.com"],"whatsapp":["393208056892"],"donna":41,"maglia":8,"italia":12,"negozio":23,"outlet":8,"data":"2026-11-30","url":"http://www.velalatinaboutique.com/"}};

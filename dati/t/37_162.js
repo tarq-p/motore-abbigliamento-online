@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["37_162"]=[["20114f63e6be","Taccomania","a","clothing store","","","taccomania@hotmail.it","https://www.facebook.com/487612351319002","Corso Umberto I, 14",40.5782,9.25684,"Uddusò/Buddusò","IT","n",65,""]];

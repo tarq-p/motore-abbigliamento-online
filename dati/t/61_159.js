@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["61_159"]=[["fa371c5fa248","Cetrangolo Brothers","a","clothing store","","","","https://www.facebook.com/112664860566089","Lungomare Trieste, 84059 Camerota SA, Italia",39.99962,15.37343,"Camerota","IT","n",54,""]];

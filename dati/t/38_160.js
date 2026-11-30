@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["38_160"]=[["437932c5ad14","Ricami Creativi Antonella","a","fashion and apparel store","+39 327 022 5274","","","","VIALE EUROPA 1",40.03395,9.6404,"Triei","IT","a",20,"m"]];

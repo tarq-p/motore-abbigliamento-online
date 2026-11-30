@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["63_151"]={"oed9fdcd1278b":{"data":"2026-11-23","motivo":"pagina troppo lenta","url":"http://www.benetton.com"},"o6f450adc3a63":{"vivo":true,"lingua":"it","prezzo":129,"nPrezzi":7,"whatsapp":["393347531238"],"social":{"facebook":"https://www.facebook.com/k2shop.it/"},"italia":3,"negozio":139,"data":"2026-11-30","url":"http://www.k2shop.it/"}};

@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["38_158"]=[["acdf84280220","Abbigliamento Iarossi Maria Concetta","a","clothing store","+39 340 764 3217","","","","VIA ROMA 83",39.6994,9.57729,"Tertenia","IT","a",50,"m"],["e72378b17c03","Laboratorio Sartoriale Di Marianna Sioni","s","tailor","+39 388 364 6138","","","","VIA ROMA 182",39.69802,9.57653,"Tertenia","IT","a",50,"m"]];

@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["65_154"]={"oc9fd83e2f64e":{"vivo":true,"vuoto":true,"lingua":"it","donna":1,"data":"2026-11-30","url":"https://www.atelierdamore.com/"},"o1ae1c993a470":{"data":"2026-11-23","motivo":"HTTP Error 403: Forbidden","url":"https://bit.ly/TheBakeryOnline"}};

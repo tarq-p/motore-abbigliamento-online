@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["53_167"]={"o371937fab34e":{"vivo":true,"lingua":"it","email":["info@monsignorcamicie.it"],"whatsapp":["393398150475"],"social":{"facebook":"https://www.facebook.com/monsignorcamiceria/reviews"},"italia":3,"sartoria":3,"negozio":1,"lusso":2,"data":"2026-11-30","url":"https://monsignorcamicie.it/"}};

@@ -1,0 +1,1 @@
+(window.MA_S=window.MA_S||{})["54_167"]={"ob9d26ae217b8":{"data":"2026-11-30","motivo":"il sito chiede di non essere letto (robots.txt)","url":"http://modauomocesareoddi.myshopify.com/"},"oc0d44153c2aa":{"data":"2026-11-30","motivo":"HTTP Error 403: Forbidden","url":"http://www.coal.it/elenco-dettagli.php?id_dett=73"}};

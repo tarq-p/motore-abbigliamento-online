@@ -1,0 +1,1 @@
+(window.MA_T=window.MA_T||{})["54_148"]=[["773b64cf3745","Ellebags by Leon","a","fashion and apparel store","","https://ellebagsbyleon.wixsite.com/ellebagsbyleon","ellebagsbyleon@gmail.com","https://www.facebook.com/1118018505017787","",37.19642,13.6766,"Palma di Montechiaro","IT","n",8,""]];
